@@ -25,6 +25,10 @@ export {
   setDisplayTimeZone,
   toDisplayTime,
 } from './utils/display-time';
+export { default as useLatestCallback } from './utils/use-latest-callback';
+export {
+  codeLabel, downloadCsv, humanize, labelCsv,
+} from './utils/csv';
 export { default as ConflictPanel } from './components/ConflictPanel';
 export { default as UploadBar, formatFileSize } from './components/UploadBar';
 export {
