@@ -34,6 +34,7 @@ export { default as UploadBar, formatFileSize } from './components/UploadBar';
 export {
   ImportDialog, FileDrop, ChoiceList, StatRow,
 } from './components/ImportDialogKit';
+export { FormDialog, SetupSearcher, useDeleteConfirm } from './components/SetupKit';
 
 export {
   DashboardHeader,

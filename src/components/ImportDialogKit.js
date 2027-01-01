@@ -41,11 +41,11 @@ const useStyles = makeStyles((theme) => ({
 }));
 
 export function ImportDialog({
-  open = true, title, step, onClose, busy, closeLabel, hint, actions, children,
+  open = true, title, step, onClose, busy, closeLabel, hint, actions, children, maxWidth = 'sm',
 }) {
   const classes = useStyles();
   return (
-    <Dialog open={open} onClose={busy ? undefined : onClose} fullWidth maxWidth="sm">
+    <Dialog open={open} onClose={busy ? undefined : onClose} fullWidth maxWidth={maxWidth}>
       <div className={classes.head}>
         <div>
           <Typography>{title}</Typography>
