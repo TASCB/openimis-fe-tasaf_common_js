@@ -43,6 +43,11 @@ const STATUS_TONE = {
   ARCHIVED: 'finished',
   REJECTED: 'stopped',
   CANCELLED: 'stopped',
+  PLANNED: 'confirmed',
+  OPEN: 'running',
+  MERGED: 'stopped',
+  RETURNED: 'planning',
+  REVIEWED: 'finished',
 };
 
 const dateParam = (d) => [
